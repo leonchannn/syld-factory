@@ -4,7 +4,8 @@
 
 ## 在线访问地址
 
-- **GitHub Pages 入口**：https://leonchannn.github.io/syld-factory/
+- **Cloudflare Pages 入口（国内访问推荐）**：https://syld-factory.pages.dev/
+- **GitHub Pages 入口（备用）**：https://leonchannn.github.io/syld-factory/
 
 ## V5.0 旗舰升级亮点（资料融合 · 屋顶修复 · 精模重塑 · 融会贯通）
 
